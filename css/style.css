@@ -2226,7 +2226,7 @@ h1, h2, h3, h4 {
 }
 
 /* ==========================================================================
-   Christmas Hero Snowfall & Santa Sleigh Banner
+   3D Realistic Christmas Hero Snowfall & Santa Sky Runway
    ========================================================================== */
 .hero-snow-canvas {
   position: absolute;
@@ -2247,187 +2247,199 @@ h1, h2, h3, h4 {
   z-index: 3;
 }
 
-.hero-christmas-stage {
+/* Open borderless sky runway directly above "Book a visit" */
+.hero-christmas-runway {
   width: 100%;
-  max-width: 760px;
-  margin: 0 auto 22px;
+  max-width: 1040px;
+  margin: 0 auto 14px;
   position: relative;
-  overflow: visible;
+  overflow: hidden;
+  perspective: 1150px;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
+  background: radial-gradient(ellipse 68% 60% at 50% 62%, rgba(251, 191, 36, 0.14) 0%, rgba(124, 58, 237, 0.12) 48%, rgba(8, 16, 36, 0) 78%);
+  border-radius: 26px;
 }
 
-.santa-sleigh-runner {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 18px;
+.santa-3d-track {
+  position: relative;
   width: 100%;
-  padding: 14px 22px;
-  border-radius: 22px;
-  background: linear-gradient(135deg, rgba(16, 26, 58, 0.78) 0%, rgba(56, 28, 102, 0.66) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.24);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  box-shadow: 0 18px 42px rgba(5, 10, 28, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  min-height: 248px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+  padding: 32px 0 16px;
+}
+
+.santa-3d-actor {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  transform-style: preserve-3d;
   will-change: transform, opacity;
 }
 
-.santa-sleigh-runner.is-entering {
-  animation: santaSlideIn 2.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+.santa-3d-actor.is-running {
+  animation: santaRunAcross 11s linear infinite;
 }
 
-.santa-svg-wrap {
-  flex: 0 0 280px;
-  max-width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.santa-sleigh-svg {
-  width: 100%;
-  height: auto;
-  display: block;
-  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.35));
-}
-
-.santa-sleigh-group {
-  transform-origin: 110px 72px;
-  animation: sleighFloat 3.2s ease-in-out infinite;
-}
-
-.santa-waving-arm {
-  transform-origin: 118px 52px;
-  animation: santaWave 1.6s ease-in-out infinite;
-}
-
-.reindeer-group.r-front {
-  transform-origin: 294px 65px;
-  animation: reindeerPrance 1.9s ease-in-out infinite;
-}
-
-.reindeer-group.r-back {
-  transform-origin: 222px 70px;
-  animation: reindeerPrance 1.9s ease-in-out -0.45s infinite;
-}
-
-.rudolph-glow {
-  transform-origin: 333px 41.5px;
-  animation: rudolphGlow 1.5s ease-in-out infinite;
-}
-
-.twinkle-star {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: starTwinkle 1.8s ease-in-out infinite;
-}
-.twinkle-star.t2 { animation-delay: 0.6s; }
-.twinkle-star.t3 { animation-delay: 1.2s; }
-
-.santa-speech-bubble {
+.santa-3d-bubble {
   position: relative;
-  flex: 1 1 auto;
-  min-width: 0;
-  background: linear-gradient(180deg, #fffdf9 0%, #fff7eb 100%);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.97) 0%, rgba(255, 248, 235, 0.94) 100%);
   color: var(--navy-900);
-  border: 2px solid #f5c96b;
+  border: 2px solid rgba(245, 197, 88, 0.92);
   border-radius: 18px;
-  padding: 13px 18px;
-  box-shadow: 0 12px 28px rgba(8, 12, 30, 0.28);
-  text-align: left;
-  opacity: 1;
+  padding: 9px 18px;
+  text-align: center;
+  box-shadow: 0 14px 32px rgba(4, 10, 28, 0.45), 0 0 22px rgba(251, 191, 36, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transform: translateZ(26px);
+  max-width: 340px;
 }
 
-.santa-sleigh-runner.is-entering .santa-speech-bubble {
-  opacity: 0;
-  animation: speechPop 0.55s cubic-bezier(0.22, 1, 0.36, 1) 1.35s forwards;
-}
-
-/* Left-pointing pointer arrow toward Santa on desktop */
-.santa-speech-bubble::before {
+.santa-3d-bubble::after {
   content: '';
   position: absolute;
-  left: -10px;
-  top: 50%;
-  transform: translateY(-50%) rotate(45deg);
-  width: 16px;
-  height: 16px;
-  background: #fff9f0;
-  border-left: 2px solid #f5c96b;
-  border-bottom: 2px solid #f5c96b;
+  left: 34%;
+  bottom: -9px;
+  width: 14px;
+  height: 14px;
+  background: #fff7ea;
+  border-right: 2px solid rgba(245, 197, 88, 0.92);
+  border-bottom: 2px solid rgba(245, 197, 88, 0.92);
+  transform: rotate(45deg);
 }
 
-.santa-festive-tag {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 11px;
+.santa-3d-tag {
+  display: inline-block;
+  font-size: 10px;
   font-weight: 800;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: #b91c1c;
-  background: #fee2e2;
-  padding: 3px 10px;
+  background: rgba(254, 226, 226, 0.95);
+  padding: 2px 9px;
   border-radius: 999px;
-  margin-bottom: 6px;
+  margin-bottom: 3px;
 }
 
-.santa-quote {
-  font-size: 18px;
+.santa-3d-quote {
+  font-size: 16.5px;
   font-weight: 800;
-  line-height: 1.25;
+  line-height: 1.2;
   color: var(--navy-900);
   margin: 0;
+  white-space: nowrap;
 }
 
-@keyframes santaSlideIn {
+.santa-3d-figure {
+  position: relative;
+  display: inline-block;
+  transform-style: preserve-3d;
+  animation: santaGallop3D 0.92s ease-in-out infinite;
+  will-change: transform;
+}
+
+.santa-3d-img {
+  width: 365px;
+  max-width: 80vw;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 16px 26px rgba(5, 10, 28, 0.62)) drop-shadow(0 0 18px rgba(251, 191, 36, 0.22));
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Live pulsing Rudolph nose glow aligned right over the lead reindeer nose */
+.santa-rudolph-beacon {
+  position: absolute;
+  left: 94.8%;
+  top: 32.8%;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(255, 110, 110, 0.95) 0%, rgba(239, 68, 68, 0.58) 38%, rgba(239, 68, 68, 0) 72%);
+  animation: rudolphBeacon 1.3s ease-in-out infinite;
+}
+
+/* Soft floating perspective shadow beneath sleigh & hooves */
+.santa-3d-ground-shadow {
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  bottom: -6px;
+  height: 14px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(4, 10, 28, 0.55) 0%, rgba(4, 10, 28, 0) 72%);
+  filter: blur(4px);
+  pointer-events: none;
+  animation: shadowPulse3D 0.92s ease-in-out infinite;
+}
+
+@keyframes santaRunAcross {
   0% {
-    transform: translateX(-115vw) translateY(8px);
+    transform: translate3d(-125%, 10px, -110px) rotateY(20deg) rotateZ(-2.5deg) scale(0.84);
     opacity: 0;
   }
-  18% {
+  8% {
     opacity: 1;
   }
-  78% {
-    transform: translateX(10px) translateY(-4px);
+  24% {
+    transform: translate3d(-28%, -4px, 24px) rotateY(6deg) rotateZ(1deg) scale(1.01);
     opacity: 1;
+  }
+  50% {
+    transform: translate3d(6%, -10px, 42px) rotateY(0deg) rotateZ(-1deg) scale(1.06);
+    opacity: 1;
+  }
+  76% {
+    transform: translate3d(42%, -3px, 18px) rotateY(-8deg) rotateZ(1.4deg) scale(1.0);
+    opacity: 1;
+  }
+  92% {
+    transform: translate3d(132%, 10px, -95px) rotateY(-20deg) rotateZ(-2.5deg) scale(0.82);
+    opacity: 0;
   }
   100% {
-    transform: translateX(0) translateY(0);
-    opacity: 1;
+    transform: translate3d(132%, 10px, -95px) rotateY(-20deg) rotateZ(-2.5deg) scale(0.82);
+    opacity: 0;
   }
 }
 
-@keyframes sleighFloat {
-  0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-3px); }
+@keyframes santaGallop3D {
+  0%, 100% {
+    transform: translateY(0px) rotateZ(-1.2deg);
+  }
+  50% {
+    transform: translateY(-7px) rotateZ(1.4deg);
+  }
 }
 
-@keyframes reindeerPrance {
-  0%, 100% { transform: translateY(0px) rotate(0deg); }
-  50% { transform: translateY(-4px) rotate(-2.5deg); }
+@keyframes shadowPulse3D {
+  0%, 100% {
+    transform: scaleX(1.0) scaleY(1.0);
+    opacity: 0.72;
+  }
+  50% {
+    transform: scaleX(0.84) scaleY(0.76);
+    opacity: 0.42;
+  }
 }
 
-@keyframes santaWave {
-  0%, 100% { transform: rotate(0deg); }
-  50% { transform: rotate(-11deg); }
-}
-
-@keyframes rudolphGlow {
-  0%, 100% { opacity: 0.72; transform: scale(0.95); }
-  50% { opacity: 1; transform: scale(1.22); }
-}
-
-@keyframes starTwinkle {
-  0%, 100% { opacity: 0.35; transform: scale(0.78); }
-  50% { opacity: 1; transform: scale(1.18); }
-}
-
-@keyframes speechPop {
-  0% { opacity: 0; transform: scale(0.84) translateY(6px); }
-  65% { opacity: 1; transform: scale(1.03) translateY(-1px); }
-  100% { opacity: 1; transform: scale(1) translateY(0); }
+@keyframes rudolphBeacon {
+  0%, 100% {
+    opacity: 0.72;
+    transform: translate(-50%, -50%) scale(0.88);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.38);
+  }
 }
 
 /* ==========================================================================
@@ -2562,42 +2574,37 @@ h1, h2, h3, h4 {
 }
 
 @media (max-width: 680px) {
-  .hero-christmas-stage {
-    margin-bottom: 18px;
-  }
-  .santa-sleigh-runner {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 10px;
-    padding: 12px 14px 14px;
+  .hero-christmas-runway {
+    margin-bottom: 10px;
     border-radius: 18px;
   }
-  .santa-svg-wrap {
-    flex: none;
-    width: 100%;
-    max-width: 268px;
+  .santa-3d-track {
+    min-height: 205px;
+    padding: 28px 0 14px;
   }
-  .santa-speech-bubble {
-    width: 100%;
-    text-align: center;
-    padding: 11px 14px;
+  .santa-3d-actor {
+    gap: 6px;
+  }
+  .santa-3d-img {
+    width: 245px;
+    max-width: 72vw;
+  }
+  .santa-3d-bubble {
+    padding: 7px 12px;
     border-radius: 14px;
+    max-width: 290px;
   }
-  .santa-speech-bubble::before {
-    left: 50%;
-    top: -9px;
-    transform: translateX(-50%) rotate(45deg);
-    border-left: 2px solid #f5c96b;
-    border-top: 2px solid #f5c96b;
-    border-bottom: none;
+  .santa-3d-tag {
+    font-size: 9.5px;
+    padding: 2px 8px;
   }
-  .santa-quote {
-    font-size: 16px;
+  .santa-3d-quote {
+    font-size: 14px;
+    white-space: normal;
   }
-  .santa-festive-tag {
-    font-size: 10.5px;
-    padding: 3px 9px;
+  .santa-rudolph-beacon {
+    width: 18px;
+    height: 18px;
   }
 }
 
@@ -2612,22 +2619,24 @@ h1, h2, h3, h4 {
   .hero-doctor-photo-wrap {
     height: 256px;
   }
-  .santa-svg-wrap {
-    max-width: 245px;
+  .santa-3d-track {
+    min-height: 196px;
+    padding: 26px 0 14px;
   }
-  .santa-quote {
-    font-size: 15.5px;
+  .santa-3d-img {
+    width: 224px;
+    max-width: 70vw;
+  }
+  .santa-3d-quote {
+    font-size: 13.5px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .santa-sleigh-runner.is-entering,
-  .santa-sleigh-runner.is-entering .santa-speech-bubble,
-  .santa-sleigh-group,
-  .santa-waving-arm,
-  .reindeer-group,
-  .rudolph-glow,
-  .twinkle-star {
+  .santa-3d-actor.is-running,
+  .santa-3d-figure,
+  .santa-3d-ground-shadow,
+  .santa-rudolph-beacon {
     animation: none !important;
     opacity: 1 !important;
     transform: none !important;

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Smile &amp; Co. — Multispeciality Dental Clinic &amp; Implant Center, Vadodara</title>
 <link rel="icon" type="image/svg+xml" href="images/smile-and-co-logo.svg">
-<link rel="stylesheet" href="css/style.css?v=20261225a">
+<link rel="stylesheet" href="css/style.css?v=20261225c">
 </head>
 <body>
 
@@ -63,147 +63,19 @@
   <canvas id="hero-snow-canvas" class="hero-snow-canvas" aria-hidden="true"></canvas>
 
   <div class="container hero-body">
-    <!-- CHRISTMAS SANTA & REINDEER BANNER -->
-    <div class="hero-christmas-stage" id="hero-christmas-stage" role="region" aria-label="Christmas Greeting from The Smile &amp; Co." title="Tap to replay Santa's sleigh">
-      <div class="santa-sleigh-runner is-entering" id="santa-sleigh-runner">
-        <div class="santa-svg-wrap" aria-hidden="true">
-          <svg class="santa-sleigh-svg" viewBox="0 0 360 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="sleighRed" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#ef4444"/>
-                <stop offset="60%" stop-color="#b91c1c"/>
-                <stop offset="100%" stop-color="#7f1d1d"/>
-              </linearGradient>
-              <linearGradient id="goldTrim" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0%" stop-color="#fde68a"/>
-                <stop offset="50%" stop-color="#f59e0b"/>
-                <stop offset="100%" stop-color="#fef08a"/>
-              </linearGradient>
-              <linearGradient id="deerFur" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#b47a49"/>
-                <stop offset="100%" stop-color="#7c4a24"/>
-              </linearGradient>
-              <radialGradient id="rudolphHalo" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#ff4d4d" stop-opacity="0.95"/>
-                <stop offset="55%" stop-color="#ef4444" stop-opacity="0.45"/>
-                <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-
-            <!-- Sparkling stardust trail behind sleigh -->
-            <g class="santa-trail">
-              <circle cx="14" cy="76" r="2.2" fill="#fde68a" class="twinkle-star t1"/>
-              <circle cx="28" cy="64" r="1.8" fill="#ffffff" class="twinkle-star t2"/>
-              <circle cx="42" cy="84" r="2.4" fill="#fcd34d" class="twinkle-star t3"/>
-              <path d="M22 50 L23.5 54 L27.5 55.5 L23.5 57 L22 61 L20.5 57 L16.5 55.5 L20.5 54 Z" fill="#fef08a" class="twinkle-star t1"/>
-              <path d="M52 38 L53.1 41.2 L56.3 42.3 L53.1 43.4 L52 46.6 L50.9 43.4 L47.7 42.3 L50.9 41.2 Z" fill="#ffffff" class="twinkle-star t2"/>
-              <path d="M12 90 Q38 82 68 88" stroke="url(#goldTrim)" stroke-width="1.4" stroke-dasharray="3 4" opacity="0.7" stroke-linecap="round"/>
-            </g>
-
-            <!-- Golden reins connecting sleigh to reindeer -->
-            <path d="M156 64 C185 72, 206 68, 228 60" stroke="url(#goldTrim)" stroke-width="1.8" stroke-linecap="round" opacity="0.95"/>
-            <path d="M156 64 C205 80, 260 72, 304 54" stroke="url(#goldTrim)" stroke-width="1.5" stroke-linecap="round" opacity="0.85"/>
-
-            <!-- Sleigh + Santa group -->
-            <g class="santa-sleigh-group">
-              <!-- Golden runner -->
-              <path d="M52 96 C66 96, 134 96, 152 96 C164 96, 170 88, 166 80 C164 76, 158 76, 157 81 C156 84, 152 88, 145 88"
-                    stroke="url(#goldTrim)" stroke-width="4" stroke-linecap="round" fill="none"/>
-              <path d="M74 86 L74 95 M130 86 L130 95" stroke="url(#goldTrim)" stroke-width="3.2" stroke-linecap="round"/>
-
-              <!-- Gift sack tucked behind Santa -->
-              <path d="M62 72 C56 58, 60 44, 72 42 C82 40, 92 48, 92 64 L90 76 L66 76 Z" fill="#92400e"/>
-              <path d="M66 44 C70 36, 78 36, 82 44" fill="#d97706"/>
-              <!-- Tiny gift box popping out -->
-              <rect x="68" y="34" width="13" height="12" rx="2" fill="#7c3aed" stroke="#fde68a" stroke-width="1.2"/>
-              <path d="M74.5 34 V46 M68 40 H81" stroke="#fde68a" stroke-width="1.5"/>
-
-              <!-- Santa torso -->
-              <ellipse cx="110" cy="60" rx="16" ry="18" fill="url(#sleighRed)"/>
-              <!-- White coat trim & belt -->
-              <rect x="96" y="61" width="28" height="4.5" rx="2" fill="#111827"/>
-              <rect x="106" y="60" width="8" height="6.5" rx="1.2" fill="none" stroke="#fde68a" stroke-width="1.8"/>
-              <path d="M110 46 V60" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round"/>
-
-              <!-- Waving right arm -->
-              <g class="santa-waving-arm">
-                <path d="M118 52 C128 48, 134 38, 134 29" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/>
-                <circle cx="134" cy="28" r="4.8" fill="#ffffff"/>
-                <circle cx="135" cy="24" r="4.2" fill="#fde68a"/>
-              </g>
-
-              <!-- Santa head & fluffy beard -->
-              <circle cx="109" cy="36" r="10.5" fill="#fed7aa"/>
-              <path d="M98 37 C98 48, 104 54, 110 54 C117 54, 122 47, 120 37 C116 40, 113 41, 109 41 C105 41, 101 40, 98 37 Z" fill="#ffffff"/>
-              <!-- Mustache -->
-              <path d="M104 39 C106 37.5, 108 38.5, 109 40 C110 38.5, 112 37.5, 114 39 C112 42, 106 42, 104 39 Z" fill="#f8fafc"/>
-              <!-- Rosy cheek & smiling eye -->
-              <circle cx="113.5" cy="37" r="1.8" fill="#f87171" opacity="0.65"/>
-              <circle cx="112" cy="33.5" r="1.3" fill="#1e293b"/>
-              <circle cx="106.5" cy="33.5" r="1.3" fill="#1e293b"/>
-              <!-- Santa hat -->
-              <path d="M98 31 C98 20, 110 15, 120 20 C123 21.5, 124 24, 124 26 C117 24, 107 26, 98 31 Z" fill="#dc2626"/>
-              <path d="M96.5 31 C103 28.5, 113 28, 120.5 30.5" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
-              <circle cx="124.5" cy="26.5" r="3.6" fill="#ffffff"/>
-
-              <!-- Ornate sleigh body -->
-              <path d="M58 68 C64 68, 70 76, 86 76 L132 76 C144 76, 150 67, 156 58 C158 55, 162 56, 160 61 C154 78, 146 88, 130 88 L76 88 C62 88, 54 80, 56 71 C56.5 69, 57 68, 58 68 Z"
-                    fill="url(#sleighRed)" stroke="url(#goldTrim)" stroke-width="2.2"/>
-              <path d="M74 82 C92 78, 118 82, 140 76" stroke="url(#goldTrim)" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-            </g>
-
-            <!-- Back Reindeer (Dasher) -->
-            <g class="reindeer-group r-back">
-              <!-- Legs -->
-              <path d="M206 76 L196 92 M214 78 L210 95 M232 76 L240 91 M238 74 L249 85" stroke="#6b3e1e" stroke-width="3.6" stroke-linecap="round"/>
-              <!-- Body -->
-              <ellipse cx="222" cy="70" rx="19" ry="9.5" fill="#8b5a33" transform="rotate(-4 222 70)"/>
-              <!-- Tail -->
-              <ellipse cx="202" cy="66" rx="4" ry="2.5" fill="#f5e6d3"/>
-              <!-- Neck & Head -->
-              <path d="M234 65 L242 48" stroke="#8b5a33" stroke-width="7.5" stroke-linecap="round"/>
-              <ellipse cx="246" cy="48" rx="8.5" ry="5.5" fill="#8b5a33" transform="rotate(-12 246 48)"/>
-              <!-- Antlers -->
-              <path d="M242 43 L238 33 M240 37 L235 35 M245 42 L249 32 M247 36 L252 35" stroke="#4e2a14" stroke-width="2" stroke-linecap="round"/>
-              <!-- Harness collar -->
-              <path d="M230 62 L239 66" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
-              <circle cx="239" cy="66" r="2.2" fill="#fde68a"/>
-              <circle cx="249" cy="46.5" r="1.1" fill="#111827"/>
-              <circle cx="254" cy="47.5" r="1.8" fill="#1e293b"/>
-            </g>
-
-            <!-- Lead Reindeer (Rudolph!) -->
-            <g class="reindeer-group r-front">
-              <!-- Legs -->
-              <path d="M276 72 L264 89 M285 74 L281 92 M304 72 L314 87 M310 69 L322 79" stroke="#7c4a24" stroke-width="3.8" stroke-linecap="round"/>
-              <!-- Body -->
-              <ellipse cx="294" cy="65" rx="21" ry="10.5" fill="url(#deerFur)" transform="rotate(-6 294 65)"/>
-              <!-- Fluffy tail -->
-              <ellipse cx="272" cy="62" rx="4.5" ry="2.8" fill="#fef3c7"/>
-              <!-- Neck & Head -->
-              <path d="M308 60 L318 42" stroke="url(#deerFur)" stroke-width="8.5" stroke-linecap="round"/>
-              <ellipse cx="323" cy="42" rx="9.5" ry="6" fill="url(#deerFur)" transform="rotate(-10 323 42)"/>
-              <!-- Ear -->
-              <ellipse cx="315" cy="39" rx="4" ry="2" fill="#7c4a24" transform="rotate(-35 315 39)"/>
-              <!-- Antlers -->
-              <path d="M318 36 L313 24 M316 29 L310 27 M322 36 L328 23 M325 29 L331 28 M325 29 L326 23" stroke="#5c3317" stroke-width="2.2" stroke-linecap="round"/>
-              <!-- Red & gold jingle harness -->
-              <path d="M303 56 L314 61" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round"/>
-              <circle cx="314" cy="61" r="2.6" fill="#fde68a"/>
-              <circle cx="309" cy="58.5" r="1.9" fill="#fde68a"/>
-              <!-- Eye -->
-              <circle cx="325.5" cy="40" r="1.2" fill="#111827"/>
-              <!-- Glowing Rudolph Nose! -->
-              <circle cx="333" cy="41.5" r="9.5" fill="url(#rudolphHalo)" class="rudolph-glow"/>
-              <circle cx="333" cy="41.5" r="3" fill="#ff3b3b"/>
-              <circle cx="332" cy="40.5" r="1" fill="#ffe4e6"/>
-            </g>
-          </svg>
-        </div>
-
-        <div class="santa-speech-bubble">
-          <span class="santa-festive-tag">Merry Christmas &bull; The Smile &amp; Co.</span>
-          <p class="santa-quote">&ldquo;Your friendly neighborhood doctor.&rdquo;</p>
+    <!-- 3D CHRISTMAS SANTA RUNWAY ABOVE BOOK A VISIT -->
+    <div class="hero-christmas-runway" id="hero-christmas-stage" role="region" aria-label="Christmas Greeting from The Smile &amp; Co." title="Tap to replay Santa's flyby">
+      <div class="santa-3d-track">
+        <div class="santa-3d-actor is-running" id="santa-sleigh-runner">
+          <div class="santa-3d-bubble">
+            <span class="santa-3d-tag">Merry Christmas &bull; The Smile &amp; Co.</span>
+            <p class="santa-3d-quote">&ldquo;Your friendly neighborhood doctor.&rdquo;</p>
+          </div>
+          <div class="santa-3d-figure">
+            <img src="images/santa-sleigh-3d.png" alt="3D Santa Claus and reindeer gliding above Book a Visit" class="santa-3d-img" id="santa-3d-img" decoding="async">
+            <span class="santa-rudolph-beacon" aria-hidden="true"></span>
+            <span class="santa-3d-ground-shadow" aria-hidden="true"></span>
+          </div>
         </div>
       </div>
     </div>
@@ -1337,13 +1209,13 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; 2026 The Smile &amp; Co.. All Rights Reserved.</span>
+      <span>&copy; 2026 The Smile &amp; Co. All Rights Reserved.</span>
       <span>Manjalpur, Vadodara, Gujarat 390010&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="privacy-policy.html">Privacy Policy</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="terms.html">Terms</a></span>
     </div>
   </div>
 </footer>
 
-<script src="js/main.js?v=20261208h"></script>
+<script src="js/main.js?v=20261225b"></script>
 
 </body>
 </html>

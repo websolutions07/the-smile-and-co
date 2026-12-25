@@ -483,7 +483,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { passive: true });
   }
 
-  /* 14. Christmas Hero Snowfall Canvas Engine */
+  /* 14. Christmas Hero Snowfall Canvas + Real-Time 3D Santa Golden Stardust Trail */
   function initHeroSnow() {
     const canvas = document.getElementById('hero-snow-canvas');
     const hero = canvas ? canvas.closest('.hero-home') : null;
@@ -492,10 +492,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
+    const santaImg = document.getElementById('santa-3d-img');
     const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let width = 0;
     let height = 0;
     let flakes = [];
+    let sparkles = [];
     let rafId = null;
     let isVisible = true;
     let tick = 0;
@@ -503,7 +505,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function createFlakes() {
       const count = width < 640 ? 45 : 85;
       flakes = Array.from({ length: count }, (_, idx) => {
-        // 3 depth layers: 0 distant, 1 mid, 2 foreground glow
+        // 3 depth layers: 0 distant, 1 mid, 2 foreground bokeh glow
         const layer = idx % 3;
         const radius = layer === 0 ? (1.1 + Math.random() * 1.1) : layer === 1 ? (2.0 + Math.random() * 1.4) : (3.1 + Math.random() * 1.8);
         return {
@@ -518,6 +520,36 @@ document.addEventListener('DOMContentLoaded', () => {
           alpha: layer === 0 ? (0.35 + Math.random() * 0.25) : layer === 1 ? (0.55 + Math.random() * 0.25) : (0.72 + Math.random() * 0.24)
         };
       });
+    }
+
+    function emitSantaSparkles() {
+      if (!santaImg) return;
+      const heroRect = hero.getBoundingClientRect();
+      const sRect = santaImg.getBoundingClientRect();
+      if (sRect.width < 10) return;
+
+      // Only emit while sleigh rear is inside/near hero horizontal bounds
+      const relLeft = sRect.left - heroRect.left;
+      const relRight = sRect.right - heroRect.left;
+      if (relRight < -20 || relLeft > width + 20) return;
+
+      const emitterX = relLeft + sRect.width * 0.14;
+      const emitterY = (sRect.top - heroRect.top) + sRect.height * 0.68;
+
+      // Emit 1–2 warm golden magic sleigh-dust sparkles every frame
+      const emitCount = sparkles.length < 75 ? (tick % 2 === 0 ? 2 : 1) : 0;
+      for (let i = 0; i < emitCount; i++) {
+        sparkles.push({
+          x: emitterX + (Math.random() - 0.5) * 34,
+          y: emitterY + (Math.random() - 0.5) * 44,
+          vx: -0.7 - Math.random() * 1.4,
+          vy: (Math.random() - 0.35) * 0.8,
+          r: 1.5 + Math.random() * 2.6,
+          life: 1.0,
+          decay: 0.018 + Math.random() * 0.02,
+          isGold: Math.random() < 0.72
+        });
+      }
     }
 
     function resize() {
@@ -538,6 +570,11 @@ document.addEventListener('DOMContentLoaded', () => {
       ctx.clearRect(0, 0, width, height);
       tick += 1;
 
+      if (advance) {
+        emitSantaSparkles();
+      }
+
+      // 1. Snowflakes (3 depth-of-field layers)
       for (let i = 0; i < flakes.length; i++) {
         const f = flakes[i];
         if (advance) {
@@ -564,6 +601,35 @@ document.addEventListener('DOMContentLoaded', () => {
           ctx.fillStyle = `rgba(255, 255, 255, ${f.alpha})`;
           ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
         }
+        ctx.fill();
+      }
+
+      // 2. Trailing golden stardust behind 3D Santa sleigh
+      for (let i = sparkles.length - 1; i >= 0; i--) {
+        const s = sparkles[i];
+        if (advance) {
+          s.x += s.vx;
+          s.y += s.vy;
+          s.vy += 0.014;
+          s.life -= s.decay;
+        }
+        if (s.life <= 0) {
+          sparkles.splice(i, 1);
+          continue;
+        }
+        const grad = ctx.createRadialGradient(s.x, s.y, 0, s.x, s.y, s.r * 2.4);
+        if (s.isGold) {
+          grad.addColorStop(0, `rgba(254, 240, 138, ${s.life})`);
+          grad.addColorStop(0.45, `rgba(251, 191, 36, ${s.life * 0.72})`);
+          grad.addColorStop(1, 'rgba(251, 191, 36, 0)');
+        } else {
+          grad.addColorStop(0, `rgba(255, 255, 255, ${s.life})`);
+          grad.addColorStop(0.5, `rgba(196, 181, 253, ${s.life * 0.6})`);
+          grad.addColorStop(1, 'rgba(196, 181, 253, 0)');
+        }
+        ctx.beginPath();
+        ctx.fillStyle = grad;
+        ctx.arc(s.x, s.y, s.r * 2.4, 0, Math.PI * 2);
         ctx.fill();
       }
     }
@@ -605,14 +671,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
   initHeroSnow();
 
-  /* 15. Santa & Reindeer Sleigh Replay on Click / Tap */
+  /* 15. 3D Santa Flyby Replay on Click / Tap */
   const christmasStage = document.getElementById('hero-christmas-stage');
   const santaRunner = document.getElementById('santa-sleigh-runner');
   if (christmasStage && santaRunner) {
     christmasStage.addEventListener('click', () => {
-      santaRunner.classList.remove('is-entering');
+      santaRunner.classList.remove('is-running');
       void santaRunner.offsetWidth;
-      santaRunner.classList.add('is-entering');
+      santaRunner.classList.add('is-running');
     });
   }
 
