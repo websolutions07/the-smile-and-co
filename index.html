@@ -1,0 +1,1349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Smile &amp; Co. — Multispeciality Dental Clinic &amp; Implant Center, Vadodara</title>
+<link rel="icon" type="image/svg+xml" href="images/smile-and-co-logo.svg">
+<link rel="stylesheet" href="css/style.css?v=20261225a">
+</head>
+<body>
+
+
+
+
+
+
+
+<nav class="nav">
+  <div class="container">
+    <a href="index.html" class="logo" aria-label="The Smile &amp; Co."><img src="images/smile-and-co-logo.svg" alt="The Smile &amp; Co. Logo" class="logo-emblem"><span>The Smile &amp; Co.</span></a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="doctor-details.html"><strong>Doctors</strong></a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-right" style="display:flex;align-items:center;gap:14px">
+      <a href="contact.html" class="btn btn--white btn--sm" style="padding:8px 18px;font-size:14px">Book Visit <span class="icon-badge" style="width:28px;height:28px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+      <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle navigation">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-nav-overlay" id="mobile-overlay"></div>
+<div class="mobile-nav-drawer" id="mobile-drawer">
+  <button class="close-btn" id="mobile-close">&times;</button>
+  <a href="index.html">Home</a>
+  <a href="about.html">About Us</a>
+  <a href="services.html">Services</a>
+  <a href="doctor-details.html">Our Doctor</a>
+  <a href="blog.html">Blog &amp; Clinical Insights</a>
+  <a href="contact.html">Contact &amp; Appointments</a>
+  <div style="margin-top:20px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.1)">
+    <div style="font-size:13px;color:#94a3b8;margin-bottom:6px">Manjalpur, Vadodara</div>
+    <a href="tel:+919428019855" style="font-size:16px;color:#c4b5fd;font-weight:700;display:block;margin-bottom:8px">Call: +91 94280 19855</a>
+    <a href="https://wa.me/919428019855" target="_blank" rel="noopener" style="font-size:14px;color:#4ade80;font-weight:700;display:inline-flex;align-items:center;gap:6px">WhatsApp Us &rarr;</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<header class="hero-home">
+  <div class="hero-slideshow">
+    <div class="hero-slide is-active" style="background-image: url('images/hero_clinic.jpg');"></div>
+    <div class="hero-slide" style="background-image: url('images/patient_consultation.jpg');"></div>
+    <div class="hero-slide" style="background-image: url('images/svc_cosmetic.jpg');"></div>
+    <div class="hero-slide" style="background-image: url('images/svc_restorative.jpg');"></div>
+    <div class="hero-slideshow-overlay"></div>
+  </div>
+  <canvas id="hero-snow-canvas" class="hero-snow-canvas" aria-hidden="true"></canvas>
+
+  <div class="container hero-body">
+    <!-- CHRISTMAS SANTA & REINDEER BANNER -->
+    <div class="hero-christmas-stage" id="hero-christmas-stage" role="region" aria-label="Christmas Greeting from The Smile &amp; Co." title="Tap to replay Santa's sleigh">
+      <div class="santa-sleigh-runner is-entering" id="santa-sleigh-runner">
+        <div class="santa-svg-wrap" aria-hidden="true">
+          <svg class="santa-sleigh-svg" viewBox="0 0 360 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="sleighRed" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ef4444"/>
+                <stop offset="60%" stop-color="#b91c1c"/>
+                <stop offset="100%" stop-color="#7f1d1d"/>
+              </linearGradient>
+              <linearGradient id="goldTrim" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#fde68a"/>
+                <stop offset="50%" stop-color="#f59e0b"/>
+                <stop offset="100%" stop-color="#fef08a"/>
+              </linearGradient>
+              <linearGradient id="deerFur" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#b47a49"/>
+                <stop offset="100%" stop-color="#7c4a24"/>
+              </linearGradient>
+              <radialGradient id="rudolphHalo" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#ff4d4d" stop-opacity="0.95"/>
+                <stop offset="55%" stop-color="#ef4444" stop-opacity="0.45"/>
+                <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+
+            <!-- Sparkling stardust trail behind sleigh -->
+            <g class="santa-trail">
+              <circle cx="14" cy="76" r="2.2" fill="#fde68a" class="twinkle-star t1"/>
+              <circle cx="28" cy="64" r="1.8" fill="#ffffff" class="twinkle-star t2"/>
+              <circle cx="42" cy="84" r="2.4" fill="#fcd34d" class="twinkle-star t3"/>
+              <path d="M22 50 L23.5 54 L27.5 55.5 L23.5 57 L22 61 L20.5 57 L16.5 55.5 L20.5 54 Z" fill="#fef08a" class="twinkle-star t1"/>
+              <path d="M52 38 L53.1 41.2 L56.3 42.3 L53.1 43.4 L52 46.6 L50.9 43.4 L47.7 42.3 L50.9 41.2 Z" fill="#ffffff" class="twinkle-star t2"/>
+              <path d="M12 90 Q38 82 68 88" stroke="url(#goldTrim)" stroke-width="1.4" stroke-dasharray="3 4" opacity="0.7" stroke-linecap="round"/>
+            </g>
+
+            <!-- Golden reins connecting sleigh to reindeer -->
+            <path d="M156 64 C185 72, 206 68, 228 60" stroke="url(#goldTrim)" stroke-width="1.8" stroke-linecap="round" opacity="0.95"/>
+            <path d="M156 64 C205 80, 260 72, 304 54" stroke="url(#goldTrim)" stroke-width="1.5" stroke-linecap="round" opacity="0.85"/>
+
+            <!-- Sleigh + Santa group -->
+            <g class="santa-sleigh-group">
+              <!-- Golden runner -->
+              <path d="M52 96 C66 96, 134 96, 152 96 C164 96, 170 88, 166 80 C164 76, 158 76, 157 81 C156 84, 152 88, 145 88"
+                    stroke="url(#goldTrim)" stroke-width="4" stroke-linecap="round" fill="none"/>
+              <path d="M74 86 L74 95 M130 86 L130 95" stroke="url(#goldTrim)" stroke-width="3.2" stroke-linecap="round"/>
+
+              <!-- Gift sack tucked behind Santa -->
+              <path d="M62 72 C56 58, 60 44, 72 42 C82 40, 92 48, 92 64 L90 76 L66 76 Z" fill="#92400e"/>
+              <path d="M66 44 C70 36, 78 36, 82 44" fill="#d97706"/>
+              <!-- Tiny gift box popping out -->
+              <rect x="68" y="34" width="13" height="12" rx="2" fill="#7c3aed" stroke="#fde68a" stroke-width="1.2"/>
+              <path d="M74.5 34 V46 M68 40 H81" stroke="#fde68a" stroke-width="1.5"/>
+
+              <!-- Santa torso -->
+              <ellipse cx="110" cy="60" rx="16" ry="18" fill="url(#sleighRed)"/>
+              <!-- White coat trim & belt -->
+              <rect x="96" y="61" width="28" height="4.5" rx="2" fill="#111827"/>
+              <rect x="106" y="60" width="8" height="6.5" rx="1.2" fill="none" stroke="#fde68a" stroke-width="1.8"/>
+              <path d="M110 46 V60" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round"/>
+
+              <!-- Waving right arm -->
+              <g class="santa-waving-arm">
+                <path d="M118 52 C128 48, 134 38, 134 29" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/>
+                <circle cx="134" cy="28" r="4.8" fill="#ffffff"/>
+                <circle cx="135" cy="24" r="4.2" fill="#fde68a"/>
+              </g>
+
+              <!-- Santa head & fluffy beard -->
+              <circle cx="109" cy="36" r="10.5" fill="#fed7aa"/>
+              <path d="M98 37 C98 48, 104 54, 110 54 C117 54, 122 47, 120 37 C116 40, 113 41, 109 41 C105 41, 101 40, 98 37 Z" fill="#ffffff"/>
+              <!-- Mustache -->
+              <path d="M104 39 C106 37.5, 108 38.5, 109 40 C110 38.5, 112 37.5, 114 39 C112 42, 106 42, 104 39 Z" fill="#f8fafc"/>
+              <!-- Rosy cheek & smiling eye -->
+              <circle cx="113.5" cy="37" r="1.8" fill="#f87171" opacity="0.65"/>
+              <circle cx="112" cy="33.5" r="1.3" fill="#1e293b"/>
+              <circle cx="106.5" cy="33.5" r="1.3" fill="#1e293b"/>
+              <!-- Santa hat -->
+              <path d="M98 31 C98 20, 110 15, 120 20 C123 21.5, 124 24, 124 26 C117 24, 107 26, 98 31 Z" fill="#dc2626"/>
+              <path d="M96.5 31 C103 28.5, 113 28, 120.5 30.5" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+              <circle cx="124.5" cy="26.5" r="3.6" fill="#ffffff"/>
+
+              <!-- Ornate sleigh body -->
+              <path d="M58 68 C64 68, 70 76, 86 76 L132 76 C144 76, 150 67, 156 58 C158 55, 162 56, 160 61 C154 78, 146 88, 130 88 L76 88 C62 88, 54 80, 56 71 C56.5 69, 57 68, 58 68 Z"
+                    fill="url(#sleighRed)" stroke="url(#goldTrim)" stroke-width="2.2"/>
+              <path d="M74 82 C92 78, 118 82, 140 76" stroke="url(#goldTrim)" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+            </g>
+
+            <!-- Back Reindeer (Dasher) -->
+            <g class="reindeer-group r-back">
+              <!-- Legs -->
+              <path d="M206 76 L196 92 M214 78 L210 95 M232 76 L240 91 M238 74 L249 85" stroke="#6b3e1e" stroke-width="3.6" stroke-linecap="round"/>
+              <!-- Body -->
+              <ellipse cx="222" cy="70" rx="19" ry="9.5" fill="#8b5a33" transform="rotate(-4 222 70)"/>
+              <!-- Tail -->
+              <ellipse cx="202" cy="66" rx="4" ry="2.5" fill="#f5e6d3"/>
+              <!-- Neck & Head -->
+              <path d="M234 65 L242 48" stroke="#8b5a33" stroke-width="7.5" stroke-linecap="round"/>
+              <ellipse cx="246" cy="48" rx="8.5" ry="5.5" fill="#8b5a33" transform="rotate(-12 246 48)"/>
+              <!-- Antlers -->
+              <path d="M242 43 L238 33 M240 37 L235 35 M245 42 L249 32 M247 36 L252 35" stroke="#4e2a14" stroke-width="2" stroke-linecap="round"/>
+              <!-- Harness collar -->
+              <path d="M230 62 L239 66" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="239" cy="66" r="2.2" fill="#fde68a"/>
+              <circle cx="249" cy="46.5" r="1.1" fill="#111827"/>
+              <circle cx="254" cy="47.5" r="1.8" fill="#1e293b"/>
+            </g>
+
+            <!-- Lead Reindeer (Rudolph!) -->
+            <g class="reindeer-group r-front">
+              <!-- Legs -->
+              <path d="M276 72 L264 89 M285 74 L281 92 M304 72 L314 87 M310 69 L322 79" stroke="#7c4a24" stroke-width="3.8" stroke-linecap="round"/>
+              <!-- Body -->
+              <ellipse cx="294" cy="65" rx="21" ry="10.5" fill="url(#deerFur)" transform="rotate(-6 294 65)"/>
+              <!-- Fluffy tail -->
+              <ellipse cx="272" cy="62" rx="4.5" ry="2.8" fill="#fef3c7"/>
+              <!-- Neck & Head -->
+              <path d="M308 60 L318 42" stroke="url(#deerFur)" stroke-width="8.5" stroke-linecap="round"/>
+              <ellipse cx="323" cy="42" rx="9.5" ry="6" fill="url(#deerFur)" transform="rotate(-10 323 42)"/>
+              <!-- Ear -->
+              <ellipse cx="315" cy="39" rx="4" ry="2" fill="#7c4a24" transform="rotate(-35 315 39)"/>
+              <!-- Antlers -->
+              <path d="M318 36 L313 24 M316 29 L310 27 M322 36 L328 23 M325 29 L331 28 M325 29 L326 23" stroke="#5c3317" stroke-width="2.2" stroke-linecap="round"/>
+              <!-- Red & gold jingle harness -->
+              <path d="M303 56 L314 61" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round"/>
+              <circle cx="314" cy="61" r="2.6" fill="#fde68a"/>
+              <circle cx="309" cy="58.5" r="1.9" fill="#fde68a"/>
+              <!-- Eye -->
+              <circle cx="325.5" cy="40" r="1.2" fill="#111827"/>
+              <!-- Glowing Rudolph Nose! -->
+              <circle cx="333" cy="41.5" r="9.5" fill="url(#rudolphHalo)" class="rudolph-glow"/>
+              <circle cx="333" cy="41.5" r="3" fill="#ff3b3b"/>
+              <circle cx="332" cy="40.5" r="1" fill="#ffe4e6"/>
+            </g>
+          </svg>
+        </div>
+
+        <div class="santa-speech-bubble">
+          <span class="santa-festive-tag">Merry Christmas &bull; The Smile &amp; Co.</span>
+          <p class="santa-quote">&ldquo;Your friendly neighborhood doctor.&rdquo;</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-cards-grid">
+      <div class="booking-card">
+        <div>
+          <h3>Book a visit</h3>
+          <p class="sub">Get a callback within 10 minutes</p>
+        </div>
+        <form id="hero-callback-form">
+          <input type="text" name="name" required placeholder="Your name">
+          <input type="tel" name="phone" required placeholder="Phone number (+91 94280 19855)">
+          <button type="submit" class="btn--solid-block">Request a callback</button>
+        </form>
+        <p class="footnote">No spam. A real person calls you back, fast.</p>
+      </div>
+
+      <div class="booking-card hero-doctor-card">
+        <div class="hero-doctor-photo-wrap">
+          <img src="images/dr-prachi-sharma.png" alt="Dr. Prachi Sharma, B.D.S., M.D.S.">
+        </div>
+        <div class="hero-doctor-info">
+          <h3>Dr. Prachi Sharma, B.D.S., M.D.S.</h3>
+          <p class="hero-doctor-degree">B.D.S., M.D.S. &bull; Certified Implantologist &amp; Aesthetic Dentist</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-trust-row">
+      <div class="hero-trust-item">
+        <span class="hero-trust-stars">★★★★★</span>
+        <span><strong>4.9 / 5.0</strong> Rating (1,200+ Reviews)</span>
+      </div>
+      <span class="top-bar-sep">•</span>
+      <div class="hero-trust-item">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="color:var(--accent-400)"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+        <span>Same-Day Emergency Care</span>
+      </div>
+      <span class="top-bar-sep">•</span>
+      <div class="hero-trust-item">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="color:var(--accent-400)"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+        <span>100% Pain-Free Numbing</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="info-strip">
+    <div class="container">
+      <div class="info-strip-item">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v6a4 4 0 0 0 8 0V3M9 3v6M13 11v1a6 6 0 0 0 12 0v-2"/><circle cx="20" cy="7" r="2"/><circle cx="19" cy="19" r="2.6"/></svg>
+        <div>
+          <h4>Manjalpur Clinic</h4>
+          <p>FF-07, Park Platinum, B/h. Sun Plaza, GIDC Road, Manjalpur, Vadodara, Gujarat 390010<br><a href="contact.html" style="color:#2dd4bf;font-weight:600;text-decoration:underline">Book your visit online &rarr;</a></p>
+        </div>
+      </div>
+      <div class="info-strip-item">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5l3.2 1.8"/></svg>
+        <div>
+          <h4>Office Contact</h4>
+          <p>Call: <a href="tel:+919428019855" style="color:#fff;font-weight:700">+91 94280 19855</a><br>Email: <a href="mailto:thesmileandco.07@gmail.com" style="color:#a8b8d8">thesmileandco.07@gmail.com</a></p>
+        </div>
+      </div>
+      <div class="info-strip-item">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+        <div>
+          <h4>Clinic Hours</h4>
+          <p style="display:flex;justify-content:space-between;gap:16px"><span>Mon &ndash; Fri</span><span>8:00 AM &ndash; 6:00 PM</span></p>
+          <p style="display:flex;justify-content:space-between;gap:16px"><span>Sat &ndash; Sun</span><span>9:30 AM &ndash; 5:30 PM</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<!-- OUR STORY (SCROLL-DRIVEN HORIZONTAL CARD CONVEYOR) -->
+<section class="story-scroll-section" id="story-scroll-container">
+  <div class="story-sticky-container">
+    <div class="container story-scroll-header">
+      <span class="eyebrow"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L13.8 9.2 21 11 13.8 12.8 12 20 10.2 12.8 3 11 10.2 9.2 12 2Z"/></svg> Our Story</span>
+      <h2>Redefining Dental Care with Trust,<br>Innovation in <span class="accent">Dental Wellness</span></h2>
+      <div class="story-scroll-hint">
+        <span>Scroll down to glide through our milestones</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </div>
+    </div>
+
+    <div class="story-viewport-outer">
+      <div class="story-scroll-track" id="story-carousel-track">
+        <!-- Card 1 -->
+        <div class="stat-card">
+          <img src="images/patient_consultation.jpg" alt="Trusted by Community" class="stat-card-img">
+          <div class="content">
+            <span class="stat-chip">Community Trust</span>
+            <div class="num">3/4</div>
+            <div class="label">Trusted by<br>Community</div>
+            <div class="dashes"><span></span><span></span><span></span><span></span><span></span></div>
+            <hr>
+            <p>Over 75% of new patients choose The Smile &amp; Co. through word-of-mouth referrals from smiling Vadodara families.</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="stat-card">
+          <img src="images/hero_clinic.jpg" alt="Punctual Care" class="stat-card-img">
+          <div class="content">
+            <span class="stat-chip">Punctual Care</span>
+            <div class="num">7 Min</div>
+            <div class="label">Quick &amp;<br>Accessible</div>
+            <div class="dashes"><span></span><span></span><span></span><span></span><span></span></div>
+            <hr>
+            <p>Just 7 minutes average wait time. We value your schedule with precision appointment time-blocks.</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="stat-card">
+          <img src="images/svc_restorative.jpg" alt="Emergency Support" class="stat-card-img">
+          <div class="content">
+            <span class="stat-chip">24/7 Response</span>
+            <div class="num">24/7</div>
+            <div class="label">Emergency<br>Support</div>
+            <div class="dashes"><span></span><span></span><span></span><span></span><span></span></div>
+            <hr>
+            <p>Experiencing sudden pain or dental trauma? Our clinical team and emergency line are ready 24/7.</p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="stat-card">
+          <img src="images/svc_preventive.jpg" alt="Healthy Habits" class="stat-card-img">
+          <div class="content">
+            <span class="stat-chip">Prevention First</span>
+            <div class="num">85%</div>
+            <div class="label">Healthy Habits<br>Sustained</div>
+            <div class="dashes"><span></span><span></span><span></span><span></span><span></span></div>
+            <hr>
+            <p>85% of regular checkup patients maintain cavity-free smiles through personalized oral biome care.</p>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="stat-card">
+          <img src="images/svc_cosmetic.jpg" alt="Comfort & Care" class="stat-card-img">
+          <div class="content">
+            <span class="stat-chip">Gentle Touch</span>
+            <div class="num">92%</div>
+            <div class="label">Comfort &amp;<br>Pain-Free Care</div>
+            <div class="dashes"><span></span><span></span><span></span><span></span><span></span></div>
+            <hr>
+            <p>More than 92% of patients report zero procedural discomfort with our computer-assisted numbing system.</p>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="stat-card">
+          <img src="images/svc_orthodontics.jpg" alt="Smiles Transformed" class="stat-card-img">
+          <div class="content">
+            <span class="stat-chip">Aesthetic Mastery</span>
+            <div class="num">10K+</div>
+            <div class="label">Smiles<br>Transformed</div>
+            <div class="dashes"><span></span><span></span><span></span><span></span><span></span></div>
+            <hr>
+            <p>Over 10,000 bespoke orthodontic and cosmetic smile restorations completed with natural perfection.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="story-progress-indicator">
+      <div class="story-progress-bar-fill" id="story-progress-fill"></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- OUR DOCTORS SECTION (RIGHT AFTER OUR STORY) -->
+<section class="section section--navy" id="home-doctors" style="position:relative;overflow:hidden;padding-top:76px;padding-bottom:76px">
+  <div class="container">
+    <div class="section-head-row" style="align-items:flex-end">
+      <div class="section-head" style="margin-bottom:0">
+        <span class="eyebrow" style="background:rgba(255,255,255,0.12);color:#fff"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L13.8 9.2 21 11 13.8 12.8 12 20 10.2 12.8 3 11 10.2 9.2 12 2Z"/></svg> Clinical Leadership</span>
+        <h2 style="color:#fff">Meet the Dentist Behind<br>Your <span class="accent">Lifelong Smile</span></h2>
+        <p style="color:#a9beda;font-size:15.5px;margin-top:8px">Conservative, gentle, patient-centered family and cosmetic dentistry in a warm, home-like setting in Manjalpur, Vadodara.</p>
+      </div>
+      <a href="doctor-details.html" class="btn btn--white" style="font-weight:700"><strong>View Full Biography &rarr;</strong></a>
+    </div>
+
+    <div class="team-grid team-grid--single" style="margin-top:48px">
+      <!-- Doctor: Dr. Prachi Sharma, B.D.S., M.D.S. -->
+      <div class="doctor-home-card">
+        <a href="doctor-details.html" class="doctor-home-img-wrap" title="View Dr. Prachi Sharma, B.D.S., M.D.S.'s Profile">
+          <img src="images/dr-prachi-sharma.png" alt="Dr. Prachi Sharma, B.D.S., M.D.S. - Founder | Certified Implantologist &amp; Aesthetic Dentist" class="doctor-home-img">
+          <span class="doctor-home-badge">Practice Owner</span>
+        </a>
+        <div class="doctor-home-body">
+          <div class="doctor-home-header">
+            <h3><a href="doctor-details.html">Dr. Prachi Sharma, B.D.S., M.D.S.</a></h3>
+            <div class="doctor-home-role">Founder | Certified Implantologist &amp; Aesthetic Dentist</div>
+          </div>
+          <div class="doctor-home-edu">
+            <span class="edu-chip">Certified Implantologist &bull; Fellowship in Aesthetic Dentistry</span>
+            <span class="edu-chip">B.D.S., M.D.S. &mdash; Multispeciality Dental Surgeon</span>
+          </div>
+          <p class="doctor-home-bio">Dr. Prachi Sharma, B.D.S., M.D.S. leads The Smile &amp; Co. Multispeciality Dental Clinic And Implant Center in Manjalpur, Vadodara. As a Certified Implantologist with a Fellowship in Aesthetic Dentistry, she combines advanced implant and smile design expertise with gentle, patient-first care.</p>
+          <div class="doctor-home-footer">
+            <a href="doctor-details.html" class="doctor-link-btn"><strong>Read Biography &amp; Credentials &rarr;</strong></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- WHY CHOOSE US -->
+<section class="section section--white">
+  <div class="container why-grid">
+    <div>
+      <span class="eyebrow"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L13.8 9.2 21 11 13.8 12.8 12 20 10.2 12.8 3 11 10.2 9.2 12 2Z"/></svg> Why Choose Us</span>
+      <h2>We Treat You Like Family, Because <span class="accent">Your Smile Matters Most</span></h2>
+      <p style="margin:16px 0 28px">At The Smile &amp; Co., we combine clinical expertise, compassion, and modern comfort for warm, welcoming family and cosmetic dentistry that feels like home.</p>
+      <div class="accordion-list">
+        <details class="accordion-item" name="why-acc" open>
+          <summary><svg class="spark" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.7 4 1.8 6.3 5 7-3.2.7-4.3 3-5 7-.7-4-1.8-6.3-5-7 3.2-.7 4.3-3 5-7Z"/></svg> Compassionate &amp; Gentle Care</summary>
+          <p>Our approach goes beyond treatment—we provide warm, conservative care that ensures every patient feels comfortable, understood, and supported throughout their dental journey.</p>
+        </details>
+        <details class="accordion-item" name="why-acc">
+          <summary><svg class="spark" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.7 4 1.8 6.3 5 7-3.2.7-4.3 3-5 7-.7-4-1.8-6.3-5-7 3.2-.7 4.3-3 5-7Z"/></svg> Modern Diagnostics &amp; Comfort</summary>
+          <p>From low-dose digital imaging and gentle ultrasonic cleanings to comfortable numbing techniques, our modern tools support accurate diagnoses and calm, stress-free appointments.</p>
+        </details>
+        <details class="accordion-item" name="why-acc">
+          <summary><svg class="spark" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.7 4 1.8 6.3 5 7-3.2.7-4.3 3-5 7-.7-4-1.8-6.3-5-7 3.2-.7 4.3-3 5-7Z"/></svg> Comprehensive Family Services</summary>
+          <p>We provide complete dental care under one roof—General Dentistry, Cosmetic Dentistry, Restorative Dentistry, Preventative Dentistry, Periodontal Dentistry, Orthodontics, Oral Surgery, and Pediatric Dentistry.</p>
+        </details>
+        <details class="accordion-item" name="why-acc">
+          <summary><svg class="spark" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.7 4 1.8 6.3 5 7-3.2.7-4.3 3-5 7-.7-4-1.8-6.3-5-7 3.2-.7 4.3-3 5-7Z"/></svg> Our Honesty &amp; Trust</summary>
+          <p>We believe in complete transparency. Every patient receives itemized treatment plans, straightforward explanations without technical jargon, and no hidden surprises or unnecessary procedures.</p>
+        </details>
+        <details class="accordion-item" name="why-acc">
+          <summary><svg class="spark" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.7 4 1.8 6.3 5 7-3.2.7-4.3 3-5 7-.7-4-1.8-6.3-5-7 3.2-.7 4.3-3 5-7Z"/></svg> Patient-Centered Care</summary>
+          <p>Your comfort is our foremost priority. We offer gentle computerized anesthesia, sedation options, flexible scheduling, and custom treatment plans tailored around your lifestyle and goals.</p>
+        </details>
+      </div>
+    </div>
+    <div class="why-photo-wrap">
+      <div class="why-photo">
+        <img src="images/patient_consultation.jpg" alt="Compassionate dentist patient consultation" class="why-img">
+        <div class="why-badge why-badge--top">
+          <span class="why-badge-star">★</span>
+          <div>
+            <div class="why-badge-title">4.9 / 5.0 Rating</div>
+            <div class="why-badge-sub">Over 1,200+ Verified Patient Reviews</div>
+          </div>
+        </div>
+        <div class="why-badge why-badge--bottom">
+          <span class="why-badge-check">✓</span>
+          <div>
+            <div class="why-badge-title">Hospital-Grade Sterilization</div>
+            <div class="why-badge-sub">Board Certified Specialists &bull; 100% Pain-Free Focus</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS (Static Responsive Card Grid) -->
+<section class="section section--testi-dual" id="testimonials">
+  <div class="testi-dual-bg"></div>
+  <div class="testi-dual-container">
+    <div class="testi-dual-header">
+      <span class="eyebrow eyebrow--teal"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2L13.8 9.2 21 11 13.8 12.8 12 20 10.2 12.8 3 11 10.2 9.2 12 2Z"/></svg> Verified Patient Stories</span>
+      <h2>Real Smiles, <span class="accent">Real Transformations</span></h2>
+      <p>Authentic experiences from Vadodara patients and families cared for by Dr. Prachi Sharma at The Smile &amp; Co..</p>
+      
+      <!-- Static Summary Pills -->
+      <div class="testi-stream-toolbar">
+        <div class="testi-pill-stat">
+          <span class="pulse-dot"></span>
+          <span><strong>Verified</strong> Vadodara Patient Reviews</span>
+        </div>
+        <div class="testi-pill-stat">
+          <span>⭐ <strong>5.0 / 5.0</strong> Average Rating</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="testi-marquee-lane" aria-label="Patient testimonials gliding right">
+<div class="testi-marquee-track track-right">
+<div class="testi-stream-card">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/testi_kristin.jpg" alt="Kristin Watson" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Kristin Watson</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Business Owner &bull; Manjalpur West, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Cosmetic Dentistry</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;I've always been nervous about visiting the dentist, but The Smile &amp; Co. changed everything. Dr. Prachi Sharma took time to listen and crafted natural-looking porcelain veneers. I finally smile with confidence!&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/testi_michael.jpg" alt="Michael Carter" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Michael Carter</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Architect &bull; Alkapuri West, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Restorative Dentistry</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;Dr. Prachi made my crown and implant restoration completely stress-free. Her conservative approach and gentle chairside manner put me at ease immediately, and my bite feels completely natural.&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/makeover_patient_after.jpg" alt="Elena Morales" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Elena Morales</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Creative Director &bull; Akota, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Smile Enhancement</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;The office genuinely feels like a warm, welcoming home rather than a cold clinic. Dr. Sharma closed my midline gap conservatively and brightened my smile so naturally that friends keep complimenting me.&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card" aria-hidden="true">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/testi_kristin.jpg" alt="Kristin Watson" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Kristin Watson</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Business Owner &bull; Manjalpur West, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Cosmetic Dentistry</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;I've always been nervous about visiting the dentist, but The Smile &amp; Co. changed everything. Dr. Prachi Sharma took time to listen and crafted natural-looking porcelain veneers. I finally smile with confidence!&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card" aria-hidden="true">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/testi_michael.jpg" alt="Michael Carter" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Michael Carter</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Architect &bull; Alkapuri West, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Restorative Dentistry</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;Dr. Prachi made my crown and implant restoration completely stress-free. Her conservative approach and gentle chairside manner put me at ease immediately, and my bite feels completely natural.&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card" aria-hidden="true">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/makeover_patient_after.jpg" alt="Elena Morales" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Elena Morales</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Creative Director &bull; Akota, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Smile Enhancement</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;The office genuinely feels like a warm, welcoming home rather than a cold clinic. Dr. Sharma closed my midline gap conservatively and brightened my smile so naturally that friends keep complimenting me.&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card" aria-hidden="true">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/testi_kristin.jpg" alt="Kristin Watson" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Kristin Watson</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Business Owner &bull; Manjalpur West, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Cosmetic Dentistry</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;I've always been nervous about visiting the dentist, but The Smile &amp; Co. changed everything. Dr. Prachi Sharma took time to listen and crafted natural-looking porcelain veneers. I finally smile with confidence!&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card" aria-hidden="true">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/testi_michael.jpg" alt="Michael Carter" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Michael Carter</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Architect &bull; Alkapuri West, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Restorative Dentistry</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;Dr. Prachi made my crown and implant restoration completely stress-free. Her conservative approach and gentle chairside manner put me at ease immediately, and my bite feels completely natural.&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card" aria-hidden="true">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/makeover_patient_after.jpg" alt="Elena Morales" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Elena Morales</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Creative Director &bull; Akota, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Smile Enhancement</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;The office genuinely feels like a warm, welcoming home rather than a cold clinic. Dr. Sharma closed my midline gap conservatively and brightened my smile so naturally that friends keep complimenting me.&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card" aria-hidden="true">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/testi_kristin.jpg" alt="Kristin Watson" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Kristin Watson</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Business Owner &bull; Manjalpur West, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Cosmetic Dentistry</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;I've always been nervous about visiting the dentist, but The Smile &amp; Co. changed everything. Dr. Prachi Sharma took time to listen and crafted natural-looking porcelain veneers. I finally smile with confidence!&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card" aria-hidden="true">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/testi_michael.jpg" alt="Michael Carter" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Michael Carter</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Architect &bull; Alkapuri West, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Restorative Dentistry</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;Dr. Prachi made my crown and implant restoration completely stress-free. Her conservative approach and gentle chairside manner put me at ease immediately, and my bite feels completely natural.&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card" aria-hidden="true">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/makeover_patient_after.jpg" alt="Elena Morales" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Elena Morales</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Creative Director &bull; Akota, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Smile Enhancement</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;The office genuinely feels like a warm, welcoming home rather than a cold clinic. Dr. Sharma closed my midline gap conservatively and brightened my smile so naturally that friends keep complimenting me.&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+</div>
+</div>
+<div class="testi-marquee-lane" aria-label="Patient testimonials gliding left">
+<div class="testi-marquee-track track-left">
+<div class="testi-stream-card">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/svc_restorative.jpg" alt="David Thorne" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">David Thorne</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Engineer &bull; Gotri, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">General &amp; Urgent Care</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;When I chipped a molar right before a work trip, The Smile &amp; Co. fit me in right away. Dr. Prachi explained every option clearly without any pressure and repaired my tooth painlessly.&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/patient_consultation.jpg" alt="Sarah &amp; Liam Jenkins" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Sarah &amp; Liam Jenkins</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Family Patients &bull; Makarpura, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Pediatric Dentistry</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;Finding a dentist our whole family loves was tough until we found Dr. Prachi. She is so patient and gentle with our 6-year-old daughter that she actually looks forward to her six-month checkups!&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/svc_orthodontics.jpg" alt="Sophia Chen" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Sophia Chen</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Healthcare Analyst &bull; Manjalpur, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Orthodontics &amp; Prevention</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;Dr. Prachi guided my clear aligner orthodontic care along with my preventative cleanings. My bite alignment improved smoothly, and every team member at The Smile &amp; Co. in Vadodara makes you feel right at home.&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card" aria-hidden="true">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/svc_restorative.jpg" alt="David Thorne" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">David Thorne</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Engineer &bull; Gotri, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">General &amp; Urgent Care</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;When I chipped a molar right before a work trip, The Smile &amp; Co. fit me in right away. Dr. Prachi explained every option clearly without any pressure and repaired my tooth painlessly.&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card" aria-hidden="true">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/patient_consultation.jpg" alt="Sarah &amp; Liam Jenkins" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Sarah &amp; Liam Jenkins</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Family Patients &bull; Makarpura, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Pediatric Dentistry</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;Finding a dentist our whole family loves was tough until we found Dr. Prachi. She is so patient and gentle with our 6-year-old daughter that she actually looks forward to her six-month checkups!&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card" aria-hidden="true">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/svc_orthodontics.jpg" alt="Sophia Chen" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Sophia Chen</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Healthcare Analyst &bull; Manjalpur, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Orthodontics &amp; Prevention</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;Dr. Prachi guided my clear aligner orthodontic care along with my preventative cleanings. My bite alignment improved smoothly, and every team member at The Smile &amp; Co. in Vadodara makes you feel right at home.&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card" aria-hidden="true">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/svc_restorative.jpg" alt="David Thorne" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">David Thorne</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Engineer &bull; Gotri, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">General &amp; Urgent Care</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;When I chipped a molar right before a work trip, The Smile &amp; Co. fit me in right away. Dr. Prachi explained every option clearly without any pressure and repaired my tooth painlessly.&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card" aria-hidden="true">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/patient_consultation.jpg" alt="Sarah &amp; Liam Jenkins" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Sarah &amp; Liam Jenkins</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Family Patients &bull; Makarpura, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Pediatric Dentistry</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;Finding a dentist our whole family loves was tough until we found Dr. Prachi. She is so patient and gentle with our 6-year-old daughter that she actually looks forward to her six-month checkups!&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card" aria-hidden="true">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/svc_orthodontics.jpg" alt="Sophia Chen" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Sophia Chen</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Healthcare Analyst &bull; Manjalpur, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Orthodontics &amp; Prevention</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;Dr. Prachi guided my clear aligner orthodontic care along with my preventative cleanings. My bite alignment improved smoothly, and every team member at The Smile &amp; Co. in Vadodara makes you feel right at home.&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card" aria-hidden="true">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/svc_restorative.jpg" alt="David Thorne" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">David Thorne</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Engineer &bull; Gotri, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">General &amp; Urgent Care</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;When I chipped a molar right before a work trip, The Smile &amp; Co. fit me in right away. Dr. Prachi explained every option clearly without any pressure and repaired my tooth painlessly.&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card" aria-hidden="true">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/patient_consultation.jpg" alt="Sarah &amp; Liam Jenkins" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Sarah &amp; Liam Jenkins</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Family Patients &bull; Makarpura, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Pediatric Dentistry</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;Finding a dentist our whole family loves was tough until we found Dr. Prachi. She is so patient and gentle with our 6-year-old daughter that she actually looks forward to her six-month checkups!&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+<div class="testi-stream-card" aria-hidden="true">
+        <div>
+          <div class="testi-card-top">
+            <div class="testi-card-avatar">
+              <img src="images/svc_orthodontics.jpg" alt="Sophia Chen" loading="lazy">
+            </div>
+            <div class="testi-card-identity">
+              <div class="testi-card-name-row">
+                <h4 class="testi-card-name">Sophia Chen</h4>
+                <svg class="testi-verified-icon" viewBox="0 0 24 24" fill="currentColor" title="Verified Treatment"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </div>
+              <div class="testi-card-meta">Healthcare Analyst &bull; Manjalpur, Vadodara</div>
+            </div>
+          </div>
+          <div class="testi-card-badges" style="margin-top:14px">
+            <span class="testi-badge-proc">Orthodontics &amp; Prevention</span>
+            <div class="testi-badge-stars">
+              <span class="stars">★★★★★</span>
+              <span class="score">5.0</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card-body">
+          <p class="testi-card-quote">&ldquo;Dr. Prachi guided my clear aligner orthodontic care along with my preventative cleanings. My bite alignment improved smoothly, and every team member at The Smile &amp; Co. in Vadodara makes you feel right at home.&rdquo;</p>
+        </div>
+        <div class="testi-card-bottom">
+          <span class="testi-doc-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg> Treated by <strong>Dr. Prachi Sharma, B.D.S., M.D.S.</strong></span>
+        </div>
+      </div>
+</div>
+</div>
+
+    <!-- Section Footer Hint -->
+    <div class="testi-dual-footer">
+      <p class="testi-hint"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg> Proudly serving Vadodara families at The Smile &amp; Co. &bull; FF-07, Park Platinum, B/h. Sun Plaza, GIDC Road, Manjalpur, Vadodara, Gujarat 390010.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BLOGS TEASER -->
+<section class="section section--white">
+  <div class="container">
+    <div class="section-head-row">
+      <div class="section-head">
+        <span class="eyebrow"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L13.8 9.2 21 11 13.8 12.8 12 20 10.2 12.8 3 11 10.2 9.2 12 2Z"/></svg> Blogs</span>
+        <h2>Stories and Tips From<br><span class="accent">Around the World</span></h2>
+      </div>
+      <a href="blog.html" class="btn btn--navy">See All Blogs <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+    </div>
+    <div class="blog-grid">
+      <a href="blog-details.html" class="blog-card">
+        <img src="images/blog_myths.jpg" alt="Dental myths busted" class="card-bg">
+        <div class="txt">
+          <h4>Dental myths busted: what your teeth really need for your career</h4>
+          <div class="readmore">Read More <span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div>
+        </div>
+      </a>
+      <a href="blog-details.html" class="blog-card">
+        <img src="images/blog_flossing.jpg" alt="The truth about flossing" class="card-bg">
+        <div class="txt">
+          <h4>The truth about flossing: why skipping it isn't an option</h4>
+          <div class="readmore">Read More <span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div>
+        </div>
+      </a>
+      <a href="blog-details.html" class="blog-card">
+        <img src="images/hero_clinic.jpg" alt="The ultimate guide to brushing" class="card-bg">
+        <div class="txt">
+          <h4>The ultimate guide to brushing: are you doing it right?</h4>
+          <div class="readmore">Read More <span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section--cream">
+  <div class="container faq-grid">
+    <div>
+      <span class="eyebrow"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L13.8 9.2 21 11 13.8 12.8 12 20 10.2 12.8 3 11 10.2 9.2 12 2Z"/></svg> FAQ</span>
+      <h2><span class="accent">Questions</span> We Get Often</h2>
+      <p style="margin-top:16px">Answers to Your Most Common Questions About Dental Care and Our Services</p>
+      <div class="faq-contact-card">
+        <div class="badge-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.3 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.3 1.1L6.6 10.8Z"/></svg></div>
+        <div class="txt">
+          <h4>Still have a question?</h4>
+          <p>Our team is ready to assist you with anything you need.</p>
+        </div>
+        <a href="contact.html" class="btn btn--navy btn--sm">Make A Call <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+      </div>
+    </div>
+    <div>
+      <details class="faq-item" name="faq" open>
+        <summary>How often should I visit the dentist? <span class="toggle"><span class="toggle-plus">+</span><span class="toggle-minus">&minus;</span></span></summary>
+        <p>We recommend a routine dental checkup every six months to maintain optimal oral health, perform professional plaque cleaning, and catch any minor issues before they develop into major procedures.</p>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary>Do you offer emergency dental services? <span class="toggle"><span class="toggle-plus">+</span><span class="toggle-minus">&minus;</span></span></summary>
+        <p>Yes, we prioritize same-day appointments for acute dental needs including severe toothache, chipped or fractured teeth, and loose crowns. Call our Vadodara clinic at +91 94280 19855.</p>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary>Are your treatments painful? <span class="toggle"><span class="toggle-plus">+</span><span class="toggle-minus">&minus;</span></span></summary>
+        <p>Patient comfort is at the core of our philosophy. With gentle numbing techniques, conservative treatment planning, and a warm, home-like setting, Dr. Prachi Sharma strives to make every visit calm and stress-free.</p>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary>What dental services do you provide? <span class="toggle"><span class="toggle-plus">+</span><span class="toggle-minus">&minus;</span></span></summary>
+        <p>We provide full-spectrum family dental care under one roof: General Dentistry, Cosmetic Dentistry, Restorative Dentistry, Preventative Dentistry, Periodontal Dentistry, Orthodontics, Oral Surgery, and Pediatric Dentistry.</p>
+      </details>
+      <details class="faq-item" name="faq">
+        <summary>Do you accept insurance? <span class="toggle"><span class="toggle-plus">+</span><span class="toggle-minus">&minus;</span></span></summary>
+        <p>Yes, we accept major private health insurance and dental PPO plans. Our front desk coordinates direct electronic claims processing on your behalf and provides transparent, itemized treatment estimates upfront.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="bg"></div>
+  <div class="container cta-inner">
+    <span class="eyebrow" style="background:rgba(255,255,255,.12);color:#fff"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L13.8 9.2 21 11 13.8 12.8 12 20 10.2 12.8 3 11 10.2 9.2 12 2Z"/></svg> Get In Touch</span>
+    <h2>Let's Talk Teeth, We're<br><span class="script">Just a Smile Away</span></h2>
+    <p>Your health journey starts with one simple step, we're here to guide you.</p>
+    <a href="contact.html" class="btn btn--white">Get Started <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+    <div class="cta-divider"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <a href="index.html" class="logo" aria-label="The Smile &amp; Co."><img src="images/smile-and-co-logo.svg" alt="The Smile &amp; Co. Logo" class="logo-emblem"><span>The Smile &amp; Co.</span></a>
+      <div class="footer-contact">
+        <div class="phone">+91 94280 19855</div>
+        <div class="email">thesmileandco.07@gmail.com</div>
+      </div>
+    </div>
+    <div class="footer-grid">
+      <div>
+        <p>Multispeciality Dental Clinic And Implant Center in Manjalpur, Vadodara.<br>FF-07, Park Platinum, B/h. Sun Plaza, GIDC Road, Manjalpur, Vadodara, Gujarat 390010</p>
+        <a href="contact.html" class="btn btn--white btn--sm">Get Appointment <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+      </div>
+      <div>
+        <h5>Navigation</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctor-details.html"><strong>Our Doctor</strong></a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          <li><a href="cookies.html">Cookie Policy</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="instruction.html">Care Instructions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Follow us</h5>
+        <ul class="social-list">
+          <li><a href="https://www.instagram.com/_thesmileandco_dental/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:8px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg> Instagram (@_thesmileandco_dental)</a></li>
+          <li><a href="https://wa.me/919428019855" target="_blank" rel="noopener" style="color:#4ade80;text-decoration:none;display:inline-flex;align-items:center;gap:8px"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.75 1.23 1.6 1.99 1.1.98 2.02 1.28 2.31 1.43.29.14.46.12.63-.07.17-.19.72-.84.92-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/></svg><span>WhatsApp: +91 94280 19855</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 The Smile &amp; Co.. All Rights Reserved.</span>
+      <span>Manjalpur, Vadodara, Gujarat 390010&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="privacy-policy.html">Privacy Policy</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="terms.html">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js?v=20261208h"></script>
+
+</body>
+</html>

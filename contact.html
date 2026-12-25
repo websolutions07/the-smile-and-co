@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact &amp; Appointment Booking — The Smile &amp; Co.</title>
+<link rel="icon" type="image/svg+xml" href="images/smile-and-co-logo.svg">
+<link rel="stylesheet" href="css/style.css?v=20261225a">
+<style>
+  .contact-layout-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 48px;
+    align-items: start;
+  }
+  .contact-layout-grid > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .contact-form-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 14px;
+  }
+  @media (max-width: 960px) {
+    .contact-layout-grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 28px;
+    }
+  }
+  @media (max-width: 640px) {
+    .contact-form-row {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .contact-info-pill {
+      padding: 16px;
+      gap: 12px;
+    }
+    .contact-photo-badge {
+      flex-wrap: wrap;
+      gap: 4px 10px;
+      font-size: 12px;
+      padding: 9px 12px;
+    }
+    .contact-booking-card {
+      padding: 22px 18px !important;
+      border-radius: 18px !important;
+    }
+  }
+  .contact-page-hero h1 {
+    color: #0b1b3a !important;
+    text-shadow: none;
+  }
+  .contact-page-hero .lead {
+    color: #334155 !important;
+  }
+  .contact-photo-card {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 16px 40px rgba(8, 16, 36, 0.12);
+    border: 1px solid rgba(14, 30, 61, 0.08);
+    background: #081024;
+    margin-top: 24px;
+  }
+  .contact-photo-card img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    max-height: 380px;
+    object-fit: cover;
+    object-position: center 20%;
+    display: block;
+    transition: transform 0.4s ease;
+  }
+  .contact-photo-card:hover img {
+    transform: scale(1.02);
+  }
+  .contact-photo-badge {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    right: 16px;
+    background: rgba(8, 16, 36, 0.85);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 10px 16px;
+    border-radius: 12px;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+  }
+  .contact-photo-badge span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .contact-info-pill {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background: var(--white);
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid rgba(14, 30, 61, 0.08);
+    box-shadow: 0 4px 20px rgba(8, 16, 36, 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+  .contact-info-pill:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(8, 16, 36, 0.08);
+    border-color: rgba(13, 148, 136, 0.3);
+  }
+  .contact-info-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: #0d9488;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    box-shadow: 0 4px 12px rgba(13, 148, 136, 0.25);
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav is-solid">
+  <div class="container">
+    <a href="index.html" class="logo" aria-label="The Smile &amp; Co."><img src="images/smile-and-co-logo.svg" alt="The Smile &amp; Co. Logo" class="logo-emblem"><span>The Smile &amp; Co.</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="doctor-details.html"><strong>Doctors</strong></a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html" class="active">Contact</a>
+    </div>
+    <div class="nav-right" style="display:flex;align-items:center;gap:14px">
+      <a href="contact.html" class="btn btn--white btn--sm" style="padding:8px 18px;font-size:14px">Book Visit <span class="icon-badge" style="width:28px;height:28px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+      <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle navigation">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-nav-overlay" id="mobile-overlay"></div>
+<div class="mobile-nav-drawer" id="mobile-drawer">
+  <button class="close-btn" id="mobile-close">&times;</button>
+  <a href="index.html">Home</a>
+  <a href="about.html">About Us</a>
+  <a href="services.html">Services</a>
+  <a href="services-details.html">Service Details</a>
+  <a href="doctor-details.html"><strong>Our Doctor</strong></a>
+  <a href="blog.html">Blog</a>
+  <a href="contact.html">Book Appointment</a>
+  <div style="margin-top:20px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.12)">
+    <div style="font-size:13px;color:#94a3b8;margin-bottom:6px">Manjalpur, Vadodara</div>
+    <a href="tel:+919428019855" style="font-size:16px;color:#c4b5fd;font-weight:700;display:block;margin-bottom:8px">Call: +91 94280 19855</a>
+    <a href="https://wa.me/919428019855" target="_blank" rel="noopener" style="font-size:14px;color:#4ade80;font-weight:700;display:inline-flex;align-items:center;gap:6px">WhatsApp Us &rarr;</a>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<header class="page-hero contact-page-hero" style="padding-top:116px;padding-bottom:36px;background:linear-gradient(180deg, #ede9fe 0%, #f5f3ff 55%, #fbefe3 100%)">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L13.8 9.2 21 11 13.8 12.8 12 20 10.2 12.8 3 11 10.2 9.2 12 2Z"/></svg> The Smile &amp; Co.</span>
+      <h1 style="font-size:clamp(30px, 5vw, 44px);margin:12px 0 14px;color:#0b1b3a">We're Here to Make You <span class="accent" style="color:#6d28d9">Smile Brighter</span></h1>
+      <p class="lead" style="max-width:680px;margin:0 auto">Schedule your visit with Dr. Prachi Sharma, B.D.S., M.D.S. at The Smile &amp; Co. — Multispeciality Dental Clinic And Implant Center in Manjalpur, Vadodara.</p>
+    </div>
+  </div>
+</header>
+
+<!-- MAIN CONTACT SECTION -->
+<section class="section section--cream" style="padding-top:32px;padding-bottom:96px">
+  <div class="container contact-layout-grid">
+    <!-- Left Column: Practice Info & Consultation Photo -->
+    <div>
+      <div style="display:flex;flex-direction:column;gap:16px;margin-bottom:24px">
+        <!-- Location Card -->
+        <div class="contact-info-pill">
+          <div class="contact-info-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div style="flex:1;min-width:0">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 10px;margin-bottom:4px">
+              <h4 style="font-size:16px;color:var(--navy-800);margin:0">Practice Location</h4>
+              <span style="font-size:12px;font-weight:700;color:#6d28d9">Manjalpur, Vadodara</span>
+            </div>
+            <p style="font-size:14px;color:var(--gray-600);margin:0;line-height:1.5">FF-07, Park Platinum, B/h. Sun Plaza<br>GIDC Road, Manjalpur, Vadodara, Gujarat 390010</p>
+            <p style="font-size:12.5px;margin:6px 0 0"><a href="https://www.google.com/maps/search/?api=1&amp;query=Park+Platinum+GIDC+Road+Manjalpur+Vadodara+Gujarat+390010" target="_blank" rel="noopener" style="color:#6d28d9;font-weight:700;text-decoration:none">Open in Google Maps &rarr;</a></p>
+            <div style="font-size:12.5px;color:var(--gray-500);margin-top:6px">Convenient parking available &bull; Warm, home-like setting</div>
+          </div>
+        </div>
+
+        <!-- Phone / Hotline Card -->
+        <div class="contact-info-pill">
+          <div class="contact-info-icon" style="background:#0284c7">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div style="flex:1;min-width:0">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 10px;margin-bottom:4px">
+              <h4 style="font-size:16px;color:var(--navy-800);margin:0">Phone &amp; Email</h4>
+              <span style="font-size:11.5px;font-weight:700;background:#dcfce7;color:#15803d;padding:2px 8px;border-radius:999px">Vadodara Clinic</span>
+            </div>
+            <p style="font-size:17px;font-weight:800;color:var(--navy-800);margin:0"><a href="tel:+919428019855" style="color:inherit;text-decoration:none">+91 94280 19855</a></p>
+            <p style="font-size:13px;color:#6d28d9;font-weight:600;margin:4px 0 0"><a href="mailto:thesmileandco.07@gmail.com" style="color:inherit;text-decoration:none">thesmileandco.07@gmail.com</a></p>
+            <p style="font-size:13px;margin:6px 0 0"><a href="https://wa.me/919428019855" target="_blank" rel="noopener" style="color:#15803d;font-weight:700;text-decoration:none">WhatsApp: +91 94280 19855 &rarr;</a></p>
+          </div>
+        </div>
+
+        <!-- Practice Hours Card -->
+        <div class="contact-info-pill">
+          <div class="contact-info-icon" style="background:#0f172a">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div style="flex:1">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
+              <h4 style="font-size:16px;color:var(--navy-800);margin:0">Clinic Operating Hours</h4>
+              <span id="clinic-live-status-pill" style="font-size:11.5px;font-weight:700;background:#dcfce7;color:#15803d;padding:2px 8px;border-radius:999px">🟢 Open Now</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;font-size:13.5px;color:var(--gray-600);margin-top:4px">
+              <span><strong>Mon &ndash; Fri:</strong> 8:00 AM &ndash; 6:00 PM</span>
+              <span style="color:#0d9488;font-weight:600">Full Staff</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;font-size:13.5px;color:var(--gray-600);margin-top:2px">
+              <span><strong>Sat &ndash; Sun:</strong> 9:30 AM &ndash; 5:30 PM</span>
+              <span style="color:#0d9488;font-weight:600">Specialist On Duty</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Refined Consultation Photo Card with Perfect Framing & No Cut-off -->
+      <div class="contact-photo-card">
+        <img src="images/patient_consultation.jpg" alt="Compassionate doctor-patient consultation at The Smile &amp; Co.">
+        <div class="contact-photo-badge">
+          <span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="color:#2dd4bf"><path d="M12 2C9 2 7 3.5 5.5 3.5 4 3.5 3 5 3 7c0 2 .8 3 1 5 .3 2.4 1 8 3 8 1.6 0 1.4-3.4 2-5.5.3-1 .7-1.5 2-1.5s1.7.5 2 1.5c.6 2.1.4 5.5 2 5.5 2 0 2.7-5.6 3-8 .2-2 1-3 1-5 0-2-1-3.5-2.5-3.5C17 3.5 15 2 12 2Z"/></svg>
+            <strong>Private Consultation Suite</strong>
+          </span>
+          <span style="color:#cbd5e1;font-size:12px">Dr. Prachi Sharma, B.D.S., M.D.S.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Priority Reservation Card -->
+    <div style="background:var(--white);border-radius:24px;padding:40px;box-shadow:0 20px 50px rgba(8,16,36,0.08);border:1px solid rgba(14,30,61,0.08);max-width:100%" class="booking-card contact-booking-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;flex-wrap:wrap;gap:8px">
+        <span class="eyebrow" style="background:#e0f2fe;color:#0284c7;margin:0"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L13.8 9.2 21 11 13.8 12.8 12 20 10.2 12.8 3 11 10.2 9.2 12 2Z"/></svg> Online Reservation</span>
+        <span style="font-size:12px;font-weight:700;color:#0d9488;background:rgba(13,148,136,0.1);padding:4px 12px;border-radius:999px">🟢 Accepting New Patients</span>
+      </div>
+      <h3 style="font-size:26px;color:var(--navy-800);margin:8px 0 6px">Request an Appointment</h3>
+      <p style="font-size:14px;color:var(--gray-500);margin-bottom:24px">Complete this priority form and our concierge team will confirm your reserved operatory time within 15 minutes.</p>
+      
+      <div id="booking-success-message" style="display:none;background:#f0fdfa;border:2px solid #0d9488;border-radius:18px;padding:28px;text-align:center;margin-bottom:20px"></div>
+
+      <form id="contact-appointment-form" style="display:flex;flex-direction:column;gap:16px">
+        <div class="contact-form-row">
+          <div style="min-width:0">
+            <label for="book-name" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Your Full Name *</label>
+            <input type="text" id="book-name" required placeholder="e.g. Kristin Watson" style="width:100%;max-width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800);transition:border-color .2s ease">
+          </div>
+          <div style="min-width:0">
+            <label for="book-phone" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Phone Number *</label>
+            <input type="tel" id="book-phone" required placeholder="+91 94280 19855" style="width:100%;max-width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800);transition:border-color .2s ease">
+          </div>
+        </div>
+
+        <div>
+          <label for="book-email" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Email Address</label>
+          <input type="email" id="book-email" placeholder="patient@example.com" style="width:100%;max-width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800);transition:border-color .2s ease">
+        </div>
+
+        <div class="contact-form-row">
+          <div style="min-width:0">
+            <label for="book-service" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Desired Service</label>
+            <select id="book-service" style="width:100%;max-width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800)">
+              <option value="implants">Dental Implants</option>
+              <option value="aesthetic">Aesthetic Smile Makeover</option>
+              <option value="general">General Dentistry</option>
+              <option value="cosmetic">Cosmetic Dentistry</option>
+              <option value="restorative">Restorative Dentistry</option>
+              <option value="cleaning">Preventative Dentistry</option>
+              <option value="periodontal">Periodontal Dentistry</option>
+              <option value="invisalign">Orthodontics</option>
+              <option value="oral-surgery">Oral Surgery</option>
+              <option value="pediatric">Pediatric Dentistry</option>
+            </select>
+          </div>
+          <div style="min-width:0">
+            <label for="book-doctor" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Preferred Doctor</label>
+            <select id="book-doctor" style="width:100%;max-width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800)">
+              <option value="prachi">Dr. Prachi Sharma, B.D.S., M.D.S.</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="book-datetime" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Preferred Date &amp; Time Window</label>
+          <input type="datetime-local" id="book-datetime" style="width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800)">
+        </div>
+
+        <div>
+          <label for="book-notes" style="font-size:13px;font-weight:700;color:var(--navy-800);display:block;margin-bottom:6px">Medical Notes or Anxiety Concerns</label>
+          <textarea id="book-notes" rows="3" placeholder="Tell us about any specific dental symptoms, past dental anxiety, or insurance provider..." style="width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:var(--radius-sm);padding:13px 16px;font-size:14px;color:var(--navy-800)"></textarea>
+        </div>
+
+        <button type="submit" id="book-submit-btn" class="btn btn--navy" style="width:100%;justify-content:center;margin-top:6px;padding:16px;font-size:15px">
+          Confirm Appointment Request <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+        </button>
+        <div style="text-align:center;font-size:12px;color:var(--gray-500);margin-top:4px">🔒 100% HIPAA Confidential &bull; Zero Spam Guarantee</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <a href="index.html" class="logo" aria-label="The Smile &amp; Co."><img src="images/smile-and-co-logo.svg" alt="The Smile &amp; Co. Logo" class="logo-emblem"><span>The Smile &amp; Co.</span></a>
+      <div class="footer-contact">
+        <div class="phone">+91 94280 19855</div>
+        <div class="email">thesmileandco.07@gmail.com</div>
+      </div>
+    </div>
+    <div class="footer-grid">
+      <div>
+        <p>Multispeciality Dental Clinic And Implant Center in Manjalpur, Vadodara.<br>FF-07, Park Platinum, B/h. Sun Plaza, GIDC Road, Manjalpur, Vadodara, Gujarat 390010</p>
+        <a href="contact.html" class="btn btn--white btn--sm">Get Appointment <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+      </div>
+      <div>
+        <h5>Navigation</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctor-details.html"><strong>Our Doctor</strong></a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          <li><a href="cookies.html">Cookie Policy</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="instruction.html">Care Instructions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Follow us</h5>
+        <ul class="social-list">
+          <li><a href="https://www.instagram.com/_thesmileandco_dental/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:8px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg> Instagram (@_thesmileandco_dental)</a></li>
+          <li><a href="https://wa.me/919428019855" target="_blank" rel="noopener" style="color:#4ade80;text-decoration:none;display:inline-flex;align-items:center;gap:8px"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.07c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.75 1.23 1.6 1.99 1.1.98 2.02 1.28 2.31 1.43.29.14.46.12.63-.07.17-.19.72-.84.92-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/></svg><span>WhatsApp: +91 94280 19855</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 The Smile &amp; Co.. All Rights Reserved.</span>
+      <span>Manjalpur, Vadodara, Gujarat 390010&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="privacy-policy.html">Privacy Policy</a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;<a href="terms.html">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<!-- FLOATING ACTION CONCIERGE -->
+<div class="floating-concierge" id="floating-concierge">
+  <a href="tel:+919428019855" class="concierge-call-btn" title="Call The Smile &amp; Co.: +91 94280 19855">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  </a>
+  <a href="contact.html" class="concierge-book-btn" title="Book Instant Consultation">
+    <span>Book Visit</span>
+    <span class="pulse-dot"></span>
+  </a>
+</div>
+
+</body>
+</html>
